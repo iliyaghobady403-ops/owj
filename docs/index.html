@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Owj — trend discovery for content creators</title>
+  <meta name="description" content="Owj ranks YouTube, TikTok and Instagram trends and turns them into content ideas. Created by @qyyur." />
+  <meta name="page-type" content="software" />
+  <meta name="site-kind" content="software" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #141210; --surface: #1c1916; --raised: #24201c; --line: #342e28;
+      --text: #f2ebe3; --muted: #a89f94; --accent: #e8a54b; --ember: #d4654a; --ok: #6f9e7a;
+      --font-ui: "IBM Plex Sans", system-ui, sans-serif;
+      --font-display: "Fraunces", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--ink); color: var(--text); font-family: var(--font-ui); font-size: 16px; line-height: 1.55; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+    .mark { font-family: var(--font-display); font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
+    .mark span { color: var(--accent); }
+    .nav-links { display: flex; gap: 16px; font-size: 14px; color: var(--muted); }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; padding: 64px 0 48px; align-items: end; }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; padding: 40px 0 32px; gap: 28px; } }
+    h1 { font-family: var(--font-display); font-size: clamp(36px, 5vw, 56px); font-weight: 550; letter-spacing: -0.03em; line-height: 1.05; margin: 0 0 16px; }
+    .lede { color: var(--muted); font-size: 18px; max-width: 36em; margin: 0 0 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-block; padding: 12px 18px; border-radius: 4px; font-weight: 600; font-size: 14px; background: var(--accent); color: #1a1208; text-decoration: none; }
+    .btn:hover { background: #f0b45c; text-decoration: none; }
+    .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+    .btn-ghost:hover { border-color: var(--muted); background: transparent; }
+    .shot {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+      overflow: hidden; box-shadow: 0 16px 40px rgba(0,0,0,.35);
+    }
+    .shot img { display: block; width: 100%; height: auto; }
+    .shot-cap { padding: 10px 14px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); }
+    section { padding: 48px 0; border-top: 1px solid var(--line); }
+    h2 { font-family: var(--font-display); font-size: 28px; font-weight: 550; letter-spacing: -0.02em; margin: 0 0 20px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
+    .block { padding: 0; }
+    .block h3 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+    .block p { margin: 0; color: var(--muted); font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: start; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 500; font-size: 12px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; background: var(--raised); padding: 2px 6px; border-radius: 4px; }
+    pre {
+      background: var(--raised); border: 1px solid var(--line); border-radius: 8px;
+      padding: 16px 18px; overflow: auto; font-size: 13px; line-height: 1.55; color: var(--text);
+    }
+    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px;
+      display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; }
+    footer strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="mark">Ow<span>j</span></div>
+      <div class="nav-links">
+        <a href="https://github.com/iliyaghobady403-ops/owj">GitHub</a>
+        <a href="https://github.com/iliyaghobady403-ops/owj/releases">Releases</a>
+        <a href="https://t.me/qyyur">@qyyur</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div>
+        <h1>See the peak before the feed moves on.</h1>
+        <p class="lede">Owj ranks trending videos and hashtags across YouTube, TikTok and Instagram, then turns the signal into titles, hooks and formats you can shoot today — in Persian or English.</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/iliyaghobady403-ops/owj#quick-start">Install Owj</a>
+          <a class="btn btn-ghost" href="https://github.com/iliyaghobady403-ops/owj">View repository</a>
+        </div>
+      </div>
+      <figure class="shot">
+        <img src="assets/dashboard.png" alt="Owj dashboard showing ranked trends and content ideas" width="960" height="600" />
+        <figcaption class="shot-cap">Dashboard · ranked trends + idea panel · demo scan (Iran region)</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>What each platform does</h2>
+      <table>
+        <thead><tr><th>Platform</th><th>Out of the box</th><th>Needs from you</th></tr></thead>
+        <tbody>
+          <tr><td>YouTube</td><td>Ready the moment a key is set — official Data API v3 trending + search</td><td><code>YOUTUBE_API_KEY</code></td></tr>
+          <tr><td>TikTok</td><td>Public Creative Center hashtags; labelled sample fallback</td><td>Nothing (no login)</td></tr>
+          <tr><td>Instagram</td><td>Labelled sample set only — Meta has no public trend API without login</td><td>Nothing (honest about the limit)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Built for creators, not scrapers</h2>
+      <div class="grid-2">
+        <div class="block">
+          <h3>Trend score</h3>
+          <p>Views per hour, engagement, recency and reach → a 0–100 score with rising / peaking / established labels.</p>
+        </div>
+        <div class="block">
+          <h3>Content ideas</h3>
+          <p>Title angles, hooks, format, length, hashtags and sounds — generated from the clusters that are actually moving.</p>
+        </div>
+        <div class="block">
+          <h3>CLI + API + dashboard</h3>
+          <p><code>owj discover</code>, <code>owj ideas</code>, <code>owj serve</code>. JSON under <code>/api/trends</code> and <code>/api/ideas</code>.</p>
+        </div>
+        <div class="block">
+          <h3>No logins, no leaks</h3>
+          <p>Public data only. Every provider response carries source + freshness so you know what is live vs sample.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Install</h2>
+      <pre>pip install "git+https://github.com/iliyaghobady403-ops/owj"
+export OWJ_DEMO=1
+owj discover --region IR --platforms tiktok,instagram
+owj ideas --lang fa
+owj serve   # http://localhost:8080</pre>
+    </section>
+
+    <footer>
+      <div>Created by <strong><a href="https://t.me/qyyur">@qyyur</a></strong> · MIT · <a href="https://github.com/iliyaghobady403-ops/owj">iliyaghobady403-ops/owj</a></div>
+      <div>اوج — peak.</div>
+    </footer>
+  </div>
+</body>
+</html>

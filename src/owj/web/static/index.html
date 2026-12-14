@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Owj — trend discovery for creators</title>
+  <meta name="description" content="Owj ranks trending videos across YouTube, TikTok and Instagram and turns them into content ideas. Created by @qyyur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/owj.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="bar">
+      <div class="brand">
+        <div class="brand-mark">Ow<span>j</span></div>
+        <div class="brand-sub">اوج · trend radar</div>
+      </div>
+      <form class="filters" id="scan-form">
+        <div class="field">
+          <label for="q">Niche / keyword</label>
+          <input id="q" name="q" type="text" placeholder="e.g. hooks, ریلز, editing" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="region">Region</label>
+          <select id="region" name="region">
+            <option value="US">United States</option>
+            <option value="IR" selected>Iran</option>
+            <option value="GB">United Kingdom</option>
+            <option value="DE">Germany</option>
+            <option value="TR">Turkey</option>
+            <option value="AE">UAE</option>
+            <option value="IN">India</option>
+            <option value="BR">Brazil</option>
+            <option value="JP">Japan</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="lang">Idea language</label>
+          <select id="lang" name="lang">
+            <option value="auto" selected>Auto</option>
+            <option value="fa">Persian</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+        <div class="platforms" role="group" aria-label="Platforms">
+          <label><input type="checkbox" name="plat" value="youtube" checked /> YouTube</label>
+          <label><input type="checkbox" name="plat" value="tiktok" checked /> TikTok</label>
+          <label><input type="checkbox" name="plat" value="instagram" checked /> Instagram</label>
+        </div>
+        <button class="btn" type="submit" id="scan-btn">Scan trends</button>
+      </form>
+    </header>
+
+    <main class="main">
+      <section class="panel panel-trends">
+        <div class="panel-head">
+          <h1>Ranked trends</h1>
+          <div class="meta" id="trends-meta">Set a niche and scan.</div>
+        </div>
+        <div class="list" id="trends"></div>
+      </section>
+
+      <aside class="panel panel-side">
+        <div class="panel-head">
+          <h2>Sources</h2>
+          <div class="meta">freshness labelled</div>
+        </div>
+        <div class="providers" id="providers"></div>
+
+        <div class="panel-head">
+          <h2>Content ideas</h2>
+          <div class="meta" id="ideas-meta"></div>
+        </div>
+        <div class="ideas" id="ideas"></div>
+      </aside>
+    </main>
+
+    <footer class="foot">
+      <div>Created by <strong><a href="https://t.me/qyyur" rel="noopener">@qyyur</a></strong> · <a href="/about">About</a> · <a href="https://github.com/iliyaghobady403-ops/owj">GitHub</a></div>
+      <div>Owj does not require platform logins. Instagram rows are a labelled sample set.</div>
+    </footer>
+  </div>
+  <script src="/static/owj.js"></script>
+</body>
+</html>

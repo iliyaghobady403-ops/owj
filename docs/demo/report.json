@@ -1,0 +1,730 @@
+{
+  "trends": {
+    "query": {
+      "query": "",
+      "region": "IR",
+      "category": "",
+      "platforms": [
+        "tiktok",
+        "instagram"
+      ],
+      "limit": 30
+    },
+    "generated_at": "2026-12-14T07:22:58.812335+00:00",
+    "count": 18,
+    "providers": [
+      {
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "ok": true,
+        "count": 10,
+        "source": "bundled-sample",
+        "freshness": "sample dataset",
+        "note": "Demo mode: using the bundled TikTok sample set."
+      },
+      {
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "ok": true,
+        "count": 8,
+        "source": "bundled-sample",
+        "freshness": "sample dataset",
+        "note": "Instagram has no public trend API without login. Owj ships a labelled sample set so the dashboard and idea engine stay usable. Do not treat these rows as live Explore rankings."
+      }
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-en-002",
+        "title": "Hook formulas that stop the scroll",
+        "url": "https://www.tiktok.com/@scriptcraft/video/tt-en-002",
+        "author": "@scriptcraft",
+        "views": 2100000,
+        "likes": 240000,
+        "comments": 5600,
+        "shares": 42000,
+        "hashtags": [
+          "hooks",
+          "scriptwriting",
+          "reels"
+        ],
+        "sound": "Cinematic Whoosh",
+        "thumbnail": "",
+        "published_at": "2026-12-13T17:22:58.809489+00:00",
+        "age_hours": 14.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.811998+00:00",
+        "score": 80.8,
+        "velocity": 150000.0,
+        "engagement_rate": 0.137,
+        "momentum": "rising"
+      },
+      {
+        "rank": 2,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-fa-002",
+        "title": "قبل و بعد ادیت با کپ‌کات — ۳۰ ثانیه",
+        "url": "https://www.tiktok.com/@edit.tehran/video/tt-fa-002",
+        "author": "@edit.tehran",
+        "views": 920000,
+        "likes": 98000,
+        "comments": 2100,
+        "shares": 14000,
+        "hashtags": [
+          "کپکات",
+          "ادیت",
+          "قبل‌وبعد",
+          "ریلز"
+        ],
+        "sound": "Whoosh Transition Pack",
+        "thumbnail": "",
+        "published_at": "2026-12-13T22:22:58.809489+00:00",
+        "age_hours": 9.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.811989+00:00",
+        "score": 80.2,
+        "velocity": 102222.2,
+        "engagement_rate": 0.124,
+        "momentum": "rising"
+      },
+      {
+        "rank": 3,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-fa-001",
+        "title": "۵ ترفند نورپردازی ریل با لامپ اتاق",
+        "url": "https://www.tiktok.com/@noor.studio/video/tt-fa-001",
+        "author": "@noor.studio",
+        "views": 1840000,
+        "likes": 212000,
+        "comments": 4800,
+        "shares": 31000,
+        "hashtags": [
+          "ریلز",
+          "محتوا",
+          "نورپردازی",
+          "تولیدمحتوا"
+        ],
+        "sound": "Ambient Lo-Fi Beat",
+        "thumbnail": "",
+        "published_at": "2026-12-13T13:22:58.809489+00:00",
+        "age_hours": 18.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.811978+00:00",
+        "score": 78.3,
+        "velocity": 102222.2,
+        "engagement_rate": 0.1347,
+        "momentum": "rising"
+      },
+      {
+        "rank": 4,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-en-003",
+        "title": "POV: your niche is too broad",
+        "url": "https://www.tiktok.com/@nicherefine/video/tt-en-003",
+        "author": "@nicherefine",
+        "views": 3100000,
+        "likes": 390000,
+        "comments": 7100,
+        "shares": 54000,
+        "hashtags": [
+          "niche",
+          "creator",
+          "strategy"
+        ],
+        "sound": "Trending Comedy SFX",
+        "thumbnail": "",
+        "published_at": "2026-12-13T03:22:58.809489+00:00",
+        "age_hours": 28.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812006+00:00",
+        "score": 76.7,
+        "velocity": 110714.3,
+        "engagement_rate": 0.1455,
+        "momentum": "rising"
+      },
+      {
+        "rank": 5,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-fa-004",
+        "title": "ریتم کات برای ریل‌های آموزشی",
+        "url": "https://www.tiktok.com/@cut.rhythm/video/tt-fa-004",
+        "author": "@cut.rhythm",
+        "views": 410000,
+        "likes": 48000,
+        "comments": 980,
+        "shares": 7200,
+        "hashtags": [
+          "ریتم",
+          "کات",
+          "آموزشی",
+          "ریلز"
+        ],
+        "sound": "Percussion Loop 120bpm",
+        "thumbnail": "",
+        "published_at": "2026-12-13T20:22:58.809489+00:00",
+        "age_hours": 11.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812009+00:00",
+        "score": 76.2,
+        "velocity": 37272.7,
+        "engagement_rate": 0.137,
+        "momentum": "rising"
+      },
+      {
+        "rank": 6,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-fa-005",
+        "title": "داستان‌گویی ۳۰ ثانیه‌ای برای برند شخصی",
+        "url": "https://www.tiktok.com/@story.fa/video/tt-fa-005",
+        "author": "@story.fa",
+        "views": 780000,
+        "likes": 91000,
+        "comments": 2400,
+        "shares": 16000,
+        "hashtags": [
+          "داستان",
+          "برندشخصی",
+          "تولیدمحتوا"
+        ],
+        "sound": "Warm Acoustic Guitar",
+        "thumbnail": "",
+        "published_at": "2026-12-13T15:22:58.809489+00:00",
+        "age_hours": 16.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812013+00:00",
+        "score": 76.1,
+        "velocity": 48750.0,
+        "engagement_rate": 0.1403,
+        "momentum": "rising"
+      },
+      {
+        "rank": 7,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-en-001",
+        "title": "I tried posting every day for 30 days",
+        "url": "https://www.tiktok.com/@growthlab/video/tt-en-001",
+        "author": "@growthlab",
+        "views": 4200000,
+        "likes": 510000,
+        "comments": 9200,
+        "shares": 68000,
+        "hashtags": [
+          "contentcreator",
+          "growth",
+          "consistency"
+        ],
+        "sound": "Original Audio — growthlab",
+        "thumbnail": "",
+        "published_at": "2026-12-12T19:22:58.809489+00:00",
+        "age_hours": 36.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.811995+00:00",
+        "score": 75.3,
+        "velocity": 116666.7,
+        "engagement_rate": 0.1398,
+        "momentum": "rising"
+      },
+      {
+        "rank": 8,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-en-005",
+        "title": "Why your CTA is killing retention",
+        "url": "https://www.tiktok.com/@retainmore/video/tt-en-005",
+        "author": "@retainmore",
+        "views": 980000,
+        "likes": 112000,
+        "comments": 2800,
+        "shares": 19000,
+        "hashtags": [
+          "cta",
+          "retention",
+          "analytics"
+        ],
+        "sound": "Original Audio — retainmore",
+        "thumbnail": "",
+        "published_at": "2026-12-13T11:22:58.809489+00:00",
+        "age_hours": 20.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812015+00:00",
+        "score": 75.1,
+        "velocity": 49000.0,
+        "engagement_rate": 0.1365,
+        "momentum": "rising"
+      },
+      {
+        "rank": 9,
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "id": "ig-fa-002",
+        "title": "پشت‌صحنه ساخت یک ریل شبانه",
+        "url": "https://www.instagram.com/reel/ig-fa-002/",
+        "author": "@night.frame",
+        "views": 310000,
+        "likes": 28000,
+        "comments": 740,
+        "shares": 4200,
+        "hashtags": [
+          "پشت‌صحنه",
+          "ریلز",
+          "نور"
+        ],
+        "sound": "City Night Ambience",
+        "thumbnail": "",
+        "published_at": "2026-12-13T19:22:58.812033+00:00",
+        "age_hours": 12.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812188+00:00",
+        "score": 73.7,
+        "velocity": 25833.3,
+        "engagement_rate": 0.1063,
+        "momentum": "rising"
+      },
+      {
+        "rank": 10,
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "id": "ig-fa-004",
+        "title": "فرمت لیست شماره‌دار برای ریل‌های آموزشی",
+        "url": "https://www.instagram.com/reel/ig-fa-004/",
+        "author": "@list.reel",
+        "views": 380000,
+        "likes": 32000,
+        "comments": 960,
+        "shares": 6200,
+        "hashtags": [
+          "آموزشی",
+          "لیست",
+          "ریلز"
+        ],
+        "sound": "Percussion Loop 120bpm",
+        "thumbnail": "",
+        "published_at": "2026-12-13T16:22:58.812033+00:00",
+        "age_hours": 15.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812206+00:00",
+        "score": 72.8,
+        "velocity": 25333.3,
+        "engagement_rate": 0.1031,
+        "momentum": "rising"
+      },
+      {
+        "rank": 11,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-fa-003",
+        "title": "چطور کپشن فارسی بنویسیم که سیو بخوره",
+        "url": "https://www.tiktok.com/@caption.fa/video/tt-fa-003",
+        "author": "@caption.fa",
+        "views": 640000,
+        "likes": 72000,
+        "comments": 1900,
+        "shares": 11000,
+        "hashtags": [
+          "کپشن",
+          "فارسی",
+          "اینستاگرام",
+          "سیو"
+        ],
+        "sound": "Soft Piano Loop",
+        "thumbnail": "",
+        "published_at": "2026-12-13T09:22:58.809489+00:00",
+        "age_hours": 22.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812001+00:00",
+        "score": 72.6,
+        "velocity": 29090.9,
+        "engagement_rate": 0.1327,
+        "momentum": "rising"
+      },
+      {
+        "rank": 12,
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "id": "ig-en-003",
+        "title": "I remade my bio three times — results",
+        "url": "https://www.instagram.com/reel/ig-en-003/",
+        "author": "@biofix",
+        "views": 440000,
+        "likes": 36000,
+        "comments": 1100,
+        "shares": 7400,
+        "hashtags": [
+          "bio",
+          "profile",
+          "creator"
+        ],
+        "sound": "Upbeat Synth",
+        "thumbnail": "",
+        "published_at": "2026-12-13T13:22:58.812033+00:00",
+        "age_hours": 18.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812204+00:00",
+        "score": 71.8,
+        "velocity": 24444.4,
+        "engagement_rate": 0.1011,
+        "momentum": "rising"
+      },
+      {
+        "rank": 13,
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "id": "ig-fa-001",
+        "title": "ریلز ۳ بخشی: هوک / ارزش / CTA",
+        "url": "https://www.instagram.com/reel/ig-fa-001/",
+        "author": "@abzarino.ai",
+        "views": 520000,
+        "likes": 41000,
+        "comments": 1200,
+        "shares": 8600,
+        "hashtags": [
+          "ریلز",
+          "هوک",
+          "تولیدمحتوا",
+          "فارسی"
+        ],
+        "sound": "Dark Ambient Pulse",
+        "thumbnail": "",
+        "published_at": "2026-12-13T11:22:58.812033+00:00",
+        "age_hours": 20.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812182+00:00",
+        "score": 71.5,
+        "velocity": 26000.0,
+        "engagement_rate": 0.0977,
+        "momentum": "rising"
+      },
+      {
+        "rank": 14,
+        "platform": "tiktok",
+        "platform_label": "TikTok",
+        "id": "tt-en-004",
+        "title": "Three B-roll tricks that look expensive",
+        "url": "https://www.tiktok.com/@framefirst/video/tt-en-004",
+        "author": "@framefirst",
+        "views": 1750000,
+        "likes": 198000,
+        "comments": 3400,
+        "shares": 29000,
+        "hashtags": [
+          "broll",
+          "cinematography",
+          "iphone"
+        ],
+        "sound": "Cinematic Drone Pad",
+        "thumbnail": "",
+        "published_at": "2026-12-12T15:22:58.809489+00:00",
+        "age_hours": 40.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812011+00:00",
+        "score": 70.7,
+        "velocity": 43750.0,
+        "engagement_rate": 0.1317,
+        "momentum": "rising"
+      },
+      {
+        "rank": 15,
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "id": "ig-en-002",
+        "title": "Text-on-screen pacing for Reels",
+        "url": "https://www.instagram.com/reel/ig-en-002/",
+        "author": "@typeflow",
+        "views": 670000,
+        "likes": 55000,
+        "comments": 1600,
+        "shares": 9800,
+        "hashtags": [
+          "reels",
+          "typography",
+          "editing"
+        ],
+        "sound": "Soft Click Beat",
+        "thumbnail": "",
+        "published_at": "2026-12-13T05:22:58.812033+00:00",
+        "age_hours": 26.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812195+00:00",
+        "score": 70.2,
+        "velocity": 25769.2,
+        "engagement_rate": 0.0991,
+        "momentum": "rising"
+      },
+      {
+        "rank": 16,
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "id": "ig-en-004",
+        "title": "Green-screen tips without a studio",
+        "url": "https://www.instagram.com/reel/ig-en-004/",
+        "author": "@keylight",
+        "views": 510000,
+        "likes": 43000,
+        "comments": 1300,
+        "shares": 8100,
+        "hashtags": [
+          "greenscreen",
+          "diy",
+          "reels"
+        ],
+        "sound": "Tech Whoosh",
+        "thumbnail": "",
+        "published_at": "2026-12-12T21:22:58.812033+00:00",
+        "age_hours": 34.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812208+00:00",
+        "score": 66.7,
+        "velocity": 15000.0,
+        "engagement_rate": 0.1027,
+        "momentum": "rising"
+      },
+      {
+        "rank": 17,
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "id": "ig-en-001",
+        "title": "Carousel that got 40k saves",
+        "url": "https://www.instagram.com/p/ig-en-001/",
+        "author": "@saveworthy",
+        "views": 890000,
+        "likes": 72000,
+        "comments": 2100,
+        "shares": 15000,
+        "hashtags": [
+          "carousel",
+          "saves",
+          "growth"
+        ],
+        "sound": "",
+        "thumbnail": "",
+        "published_at": "2026-12-12T07:22:58.812033+00:00",
+        "age_hours": 48.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812192+00:00",
+        "score": 65.3,
+        "velocity": 18541.7,
+        "engagement_rate": 0.1001,
+        "momentum": "peaking"
+      },
+      {
+        "rank": 18,
+        "platform": "instagram",
+        "platform_label": "Instagram",
+        "id": "ig-fa-003",
+        "title": "هشتگ‌های فارسی که واقعاً کار می‌کنن",
+        "url": "https://www.instagram.com/reel/ig-fa-003/",
+        "author": "@hashtag.fa",
+        "views": 240000,
+        "likes": 19000,
+        "comments": 890,
+        "shares": 5100,
+        "hashtags": [
+          "هشتگ",
+          "اکسپلور",
+          "فارسی"
+        ],
+        "sound": "Soft Piano Loop",
+        "thumbnail": "",
+        "published_at": "2026-12-13T01:22:58.812033+00:00",
+        "age_hours": 30.0,
+        "source": "bundled-sample",
+        "fetched_at": "2026-12-14T07:22:58.812198+00:00",
+        "score": 65.1,
+        "velocity": 8000.0,
+        "engagement_rate": 0.1041,
+        "momentum": "rising"
+      }
+    ]
+  },
+  "ideas": [
+    {
+      "cluster": "ریلز",
+      "platform": "tiktok",
+      "format": "TikTok",
+      "length_hint": "21–34s vertical",
+      "title_angles": [
+        "۳ اشتباه رایج دربارهٔ ریلز که هنوز تکرار می‌شه",
+        "قبل و بعد: ریلز در کمتر از ۳۰ ثانیه",
+        "من ریلز رو این‌جوری می‌سازم — قدم‌به‌قدم"
+      ],
+      "hook_ideas": [
+        "اگه ریلز برات کار نمی‌کنه، اینو ببین…",
+        "کسی بهت نگفته دربارهٔ ریلز:",
+        "کات اول رو این‌جوری بزن تا سیو بخوره — ریلز"
+      ],
+      "hashtags": [
+        "ریلز",
+        "تولیدمحتوا",
+        "محتوا",
+        "نورپردازی",
+        "هوک",
+        "فارسی"
+      ],
+      "sounds": [
+        "Ambient Lo-Fi Beat",
+        "Dark Ambient Pulse"
+      ],
+      "why": "میانگین امتیاز ترند 75/100 روی TikTok؛ 2 مورد در حالت rising. خوشهٔ «ریلز».",
+      "evidence_urls": [
+        "https://www.tiktok.com/@noor.studio/video/tt-fa-001",
+        "https://www.instagram.com/reel/ig-fa-001/"
+      ],
+      "platform_label": "TikTok"
+    },
+    {
+      "cluster": "hooks",
+      "platform": "tiktok",
+      "format": "TikTok",
+      "length_hint": "21–34s vertical",
+      "title_angles": [
+        "۳ اشتباه رایج دربارهٔ hooks که هنوز تکرار می‌شه",
+        "قبل و بعد: hooks در کمتر از ۳۰ ثانیه",
+        "من hooks رو این‌جوری می‌سازم — قدم‌به‌قدم"
+      ],
+      "hook_ideas": [
+        "اگه hooks برات کار نمی‌کنه، اینو ببین…",
+        "کسی بهت نگفته دربارهٔ hooks:",
+        "کات اول رو این‌جوری بزن تا سیو بخوره — hooks"
+      ],
+      "hashtags": [
+        "hooks",
+        "scriptwriting",
+        "reels"
+      ],
+      "sounds": [
+        "Cinematic Whoosh"
+      ],
+      "why": "میانگین امتیاز ترند 81/100 روی TikTok؛ 1 مورد در حالت rising. خوشهٔ «hooks».",
+      "evidence_urls": [
+        "https://www.tiktok.com/@scriptcraft/video/tt-en-002"
+      ],
+      "platform_label": "TikTok"
+    },
+    {
+      "cluster": "کپکات",
+      "platform": "tiktok",
+      "format": "TikTok",
+      "length_hint": "21–34s vertical",
+      "title_angles": [
+        "۳ اشتباه رایج دربارهٔ کپکات که هنوز تکرار می‌شه",
+        "قبل و بعد: کپکات در کمتر از ۳۰ ثانیه",
+        "من کپکات رو این‌جوری می‌سازم — قدم‌به‌قدم"
+      ],
+      "hook_ideas": [
+        "اگه کپکات برات کار نمی‌کنه، اینو ببین…",
+        "کسی بهت نگفته دربارهٔ کپکات:",
+        "کات اول رو این‌جوری بزن تا سیو بخوره — کپکات"
+      ],
+      "hashtags": [
+        "کپکات",
+        "ادیت",
+        "قبل‌وبعد",
+        "ریلز"
+      ],
+      "sounds": [
+        "Whoosh Transition Pack"
+      ],
+      "why": "میانگین امتیاز ترند 80/100 روی TikTok؛ 1 مورد در حالت rising. خوشهٔ «کپکات».",
+      "evidence_urls": [
+        "https://www.tiktok.com/@edit.tehran/video/tt-fa-002"
+      ],
+      "platform_label": "TikTok"
+    },
+    {
+      "cluster": "niche",
+      "platform": "tiktok",
+      "format": "TikTok",
+      "length_hint": "21–34s vertical",
+      "title_angles": [
+        "۳ اشتباه رایج دربارهٔ niche که هنوز تکرار می‌شه",
+        "قبل و بعد: niche در کمتر از ۳۰ ثانیه",
+        "من niche رو این‌جوری می‌سازم — قدم‌به‌قدم"
+      ],
+      "hook_ideas": [
+        "اگه niche برات کار نمی‌کنه، اینو ببین…",
+        "کسی بهت نگفته دربارهٔ niche:",
+        "کات اول رو این‌جوری بزن تا سیو بخوره — niche"
+      ],
+      "hashtags": [
+        "niche",
+        "creator",
+        "strategy"
+      ],
+      "sounds": [
+        "Trending Comedy SFX"
+      ],
+      "why": "میانگین امتیاز ترند 77/100 روی TikTok؛ 1 مورد در حالت rising. خوشهٔ «niche».",
+      "evidence_urls": [
+        "https://www.tiktok.com/@nicherefine/video/tt-en-003"
+      ],
+      "platform_label": "TikTok"
+    },
+    {
+      "cluster": "ریتم",
+      "platform": "tiktok",
+      "format": "TikTok",
+      "length_hint": "21–34s vertical",
+      "title_angles": [
+        "۳ اشتباه رایج دربارهٔ ریتم که هنوز تکرار می‌شه",
+        "قبل و بعد: ریتم در کمتر از ۳۰ ثانیه",
+        "من ریتم رو این‌جوری می‌سازم — قدم‌به‌قدم"
+      ],
+      "hook_ideas": [
+        "اگه ریتم برات کار نمی‌کنه، اینو ببین…",
+        "کسی بهت نگفته دربارهٔ ریتم:",
+        "کات اول رو این‌جوری بزن تا سیو بخوره — ریتم"
+      ],
+      "hashtags": [
+        "ریتم",
+        "کات",
+        "آموزشی",
+        "ریلز"
+      ],
+      "sounds": [
+        "Percussion Loop 120bpm"
+      ],
+      "why": "میانگین امتیاز ترند 76/100 روی TikTok؛ 1 مورد در حالت rising. خوشهٔ «ریتم».",
+      "evidence_urls": [
+        "https://www.tiktok.com/@cut.rhythm/video/tt-fa-004"
+      ],
+      "platform_label": "TikTok"
+    },
+    {
+      "cluster": "داستان",
+      "platform": "tiktok",
+      "format": "TikTok",
+      "length_hint": "21–34s vertical",
+      "title_angles": [
+        "۳ اشتباه رایج دربارهٔ داستان که هنوز تکرار می‌شه",
+        "قبل و بعد: داستان در کمتر از ۳۰ ثانیه",
+        "من داستان رو این‌جوری می‌سازم — قدم‌به‌قدم"
+      ],
+      "hook_ideas": [
+        "اگه داستان برات کار نمی‌کنه، اینو ببین…",
+        "کسی بهت نگفته دربارهٔ داستان:",
+        "کات اول رو این‌جوری بزن تا سیو بخوره — داستان"
+      ],
+      "hashtags": [
+        "داستان",
+        "برندشخصی",
+        "تولیدمحتوا"
+      ],
+      "sounds": [
+        "Warm Acoustic Guitar"
+      ],
+      "why": "میانگین امتیاز ترند 76/100 روی TikTok؛ 1 مورد در حالت rising. خوشهٔ «داستان».",
+      "evidence_urls": [
+        "https://www.tiktok.com/@story.fa/video/tt-fa-005"
+      ],
+      "platform_label": "TikTok"
+    }
+  ]
+}

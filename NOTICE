@@ -1,0 +1,21 @@
+Owj (اوج)
+Copyright (c) 2026 qyyur — creator. Telegram: @qyyur (https://t.me/qyyur)
+https://github.com/iliyaghobady403-ops/owj
+
+Please keep this credit when you redistribute or fork Owj.
+
+Third-party data & services
+---------------------------
+* YouTube Data API v3 — used when the operator sets YOUTUBE_API_KEY.
+  Subject to Google's API Terms of Service. Owj does not ship a key.
+* TikTok Creative Center public hashtag inspiration endpoint — fetched
+  without login when reachable. Response shapes change; Owj degrades to
+  the bundled sample dataset and labels freshness honestly.
+* src/owj/data/sample_trends.json — synthetic, labelled sample rows for
+  TikTok and Instagram so the dashboard and idea engine stay usable
+  offline / without Instagram login. These are NOT live Explore rankings.
+* Fonts loaded by the dashboard (Fraunces, IBM Plex Sans) — Google Fonts,
+  SIL Open Font License.
+
+Owj never asks for a platform login, never stores creator credentials, and
+never queries breach / leak databases.
