@@ -36,8 +36,8 @@ jobs:
         run: |
           owj --version
           owj status
-          owj discover --platforms tiktok,instagram --limit 5 --json > /tmp/owj.json
-          python -c "import json; d=json.load(open('/tmp/owj.json')); assert d['count']>=1"
+          owj discover --platforms tiktok,instagram --limit 5 --json > owj-smoke.json
+          python -c "import json; d=json.load(open('owj-smoke.json', encoding='utf-8')); assert d['count']>=1"
   package:
     runs-on: ubuntu-latest
     steps:
