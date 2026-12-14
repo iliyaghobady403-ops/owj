@@ -98,7 +98,7 @@ def discover_cmd(
     if not settings.youtube_ready and not settings.demo_mode:
         console.print(
             "\n[yellow]Tip:[/yellow] set [bold]YOUTUBE_API_KEY[/bold] for live YouTube trends. "
-            "TikTok / Instagram still return labelled public or sample data."
+            "TikTok / Instagram rows are labelled sample data (no keyless live source)."
         )
 
 
@@ -166,7 +166,11 @@ def status_cmd() -> None:
     console.print()
     yt = "[green]ready[/green]" if settings.youtube_ready else "[yellow]needs YOUTUBE_API_KEY[/yellow]"
     console.print(f"  YouTube    {yt}")
-    console.print("  TikTok     [green]public Creative Center[/green] (falls back to labelled samples)")
+    from owj.providers.tiktok import live_enabled
+    if live_enabled():
+        console.print("  TikTok     [yellow]OWJ_TIKTOK_LIVE=1[/yellow]: tries Creative Center, falls back to labelled samples")
+    else:
+        console.print("  TikTok     [yellow]sample dataset only[/yellow] (no keyless TikTok trend API)")
     console.print("  Instagram  [yellow]sample dataset only[/yellow] (no public trend API without login)")
     console.print(f"  Cache      {settings.cache_dir}  (ttl {settings.cache_ttl_seconds}s)")
     console.print(f"  Demo mode  {'on' if settings.demo_mode else 'off'}")

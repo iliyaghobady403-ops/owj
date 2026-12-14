@@ -1,11 +1,17 @@
-"""TikTok trends via public Creative Center-style endpoints.
+"""TikTok trend rows.
 
-No login required. Endpoints change without notice, so we degrade to the
-bundled sample dataset and label freshness honestly when the live fetch fails.
+TikTok has no keyless public trend API. The Creative Center hashtag feed that
+used to answer anonymous requests now returns code 40101 ("no permission")
+unless the request carries a signed, logged-in session header (re-checked
+2026-12-15). Owj therefore serves the bundled, clearly labelled sample set by
+default and does not pretend it is live. Set OWJ_TIKTOK_LIVE=1 to try the
+Creative Center feed anyway (for example if TikTok reopens it); any failure
+still falls back to the labelled samples.
 """
 from __future__ import annotations
 
 import json
+import os
 from datetime import datetime, timedelta, timezone
 from importlib import resources
 from typing import Any
@@ -15,8 +21,7 @@ import httpx
 from owj.models import Platform, ProviderStatus, RawItem
 from owj.net import USER_AGENT
 
-# Public Creative Center hashtags feed (country-aware). This is an unofficial
-# but widely used public JSON surface; when it breaks we fall back to samples.
+# Creative Center hashtags feed (country-aware). Unofficial; opt-in only.
 CREATIVE_CENTER = (
     "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pad/v1/"
 )
@@ -26,6 +31,16 @@ def _load_samples() -> list[dict[str, Any]]:
     data = resources.files("owj").joinpath("data/sample_trends.json").read_text(encoding="utf-8")
     blob = json.loads(data)
     return list(blob.get("tiktok") or [])
+
+
+SAMPLE_NOTE = (
+    "Sample data: TikTok offers no keyless trend API (Creative Center now requires "
+    "a signed login). Rows come from the bundled sample set, not live TikTok."
+)
+
+
+def live_enabled() -> bool:
+    return os.environ.get("OWJ_TIKTOK_LIVE", "").strip().lower() in {"1", "true", "yes", "on"}
 
 
 def _sample_items(region: str, query: str, limit: int) -> list[RawItem]:
@@ -77,6 +92,14 @@ async def fetch_tiktok(
             note="Demo mode: using the bundled TikTok sample set.",
         )
 
+    if not live_enabled():
+        items = _sample_items(region, query, limit)
+        return items, ProviderStatus(
+            platform=Platform.TIKTOK, ok=True, count=len(items),
+            source="bundled-sample", freshness="sample dataset",
+            note=SAMPLE_NOTE,
+        )
+
     # Attempt a public Creative Center hashtag pull; map hashtags into synthetic
     # trend rows (Creative Center returns hashtags, not full videos).
     country = region.upper()[:2]
@@ -96,7 +119,13 @@ async def fetch_tiktok(
             r = await client.get(CREATIVE_CENTER, params=params)
             if r.status_code != 200:
                 raise httpx.HTTPStatusError(f"status {r.status_code}", request=r.request, response=r)
-            payload = r.json()
+            try:
+                payload = r.json()
+            except ValueError:
+                raise ValueError("Creative Center answered with a web page, not JSON") from None
+            code = payload.get("code")
+            if code not in (None, 0, "0"):
+                raise PermissionError(f"Creative Center code {code}: {payload.get('msg') or 'refused'}")
             # Creative Center shapes vary; look for a list under common keys.
             rows = (
                 (payload.get("data") or {}).get("list")
@@ -152,7 +181,7 @@ async def fetch_tiktok(
         return items, ProviderStatus(
             platform=Platform.TIKTOK, ok=True, count=len(items),
             source="bundled-sample", freshness="sample dataset",
-            note=f"Live Creative Center unavailable ({exc.__class__.__name__}); using bundled samples.",
+            note=f"Live Creative Center unavailable ({exc}); using bundled samples.",
         )
 
     items = _sample_items(region, query, limit)

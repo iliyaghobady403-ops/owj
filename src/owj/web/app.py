@@ -10,6 +10,7 @@ from fastapi.staticfiles import StaticFiles
 from owj import __author__, __creator_url__, __version__
 from owj.config import load_settings
 from owj.engine import OwjEngine
+from owj.providers.tiktok import live_enabled as tiktok_live_enabled
 
 STATIC = Path(__file__).parent / "static"
 
@@ -44,10 +45,16 @@ async def status() -> dict:
         },
         "tiktok": {
             "ready": True,
-            "note": "Public Creative Center hashtags; degrades to labelled samples.",
+            "live": tiktok_live_enabled(),
+            "note": (
+                "OWJ_TIKTOK_LIVE=1: tries Creative Center hashtags, degrades to labelled samples."
+                if tiktok_live_enabled()
+                else "No keyless TikTok trend API (Creative Center needs a signed login). Labelled sample dataset only."
+            ),
         },
         "instagram": {
             "ready": True,
+            "live": False,
             "note": "No public trend API without login. Labelled sample dataset only.",
         },
         "cache_ttl_seconds": s.cache_ttl_seconds,

@@ -24,7 +24,7 @@ Pull ranked signals from **YouTube**, **TikTok** and **Instagram**, score them b
 | Capability | Detail |
 |---|---|
 | YouTube | Official Data API v3 — `chart=mostPopular` by region/category, or niche search |
-| TikTok | Public Creative Center hashtag trends when reachable; labelled sample fallback |
+| TikTok | Labelled sample set by default (no keyless TikTok trend API); opt-in Creative Center attempt with `OWJ_TIKTOK_LIVE=1` |
 | Instagram | Honest labelled sample set (no public trend API without login) |
 | Trend score | Views/hour + engagement + recency + reach → 0–100, with rising / peaking / established |
 | Content ideas | Title angles, hooks, format, length, hashtags, sounds — Persian or English |
@@ -84,7 +84,7 @@ docker run --rm -p 8080:8080 -e YOUTUBE_API_KEY=your_key owj serve
 ## Platform honesty
 
 - **YouTube** — live the moment `YOUTUBE_API_KEY` is set. Subject to Google quota.
-- **TikTok** — tries the public Creative Center hashtag feed (no login). If it fails or changes shape, Owj falls back to `src/owj/data/sample_trends.json` and labels `freshness` as `sample dataset`.
+- **TikTok** — there is no keyless public trend API. The Creative Center hashtag feed now answers anonymous requests with code `40101` ("no permission") and only works with a signed, logged-in session (re-checked 2026-12-15), and the Research API needs an approved academic account. So Owj serves `src/owj/data/sample_trends.json` with `freshness: sample dataset` and says so in `note`. `OWJ_TIKTOK_LIVE=1` still tries Creative Center in case TikTok reopens it, and falls back to the samples on any refusal. **Do not treat TikTok rows as live rankings unless `freshness` says `live`.**
 - **Instagram** — Meta does not offer a public trend API without login. Owj ships a labelled sample set so the idea engine and UI stay usable. **Do not treat Instagram rows as live Explore rankings.**
 
 Every response includes a `providers[]` block with `source`, `freshness` and `note`.
@@ -97,6 +97,7 @@ See [`.env.example`](.env.example).
 |---|---|---|
 | `YOUTUBE_API_KEY` | empty | Enables live YouTube |
 | `OWJ_DEMO` | off | Force sample/demo behaviour |
+| `OWJ_TIKTOK_LIVE` | off | Try the TikTok Creative Center feed (currently refused without a signed login) |
 | `OWJ_CACHE_TTL` | 900 | Disk cache seconds |
 | `OWJ_CACHE_DIR` | `~/.cache/owj` | Cache path |
 | `OWJ_HOST` / `OWJ_PORT` | `0.0.0.0` / `8080` | Dashboard bind |

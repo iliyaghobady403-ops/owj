@@ -21,7 +21,7 @@
     <h2>What each platform does</h2>
     <ul>
       <li><strong>YouTube</strong> — live via the official YouTube Data API v3 (<code>YOUTUBE_API_KEY</code>). Trending by region/category, or search by niche.</li>
-      <li><strong>TikTok</strong> — public Creative Center hashtag trends when reachable; otherwise a labelled bundled sample. No TikTok login.</li>
+      <li><strong>TikTok</strong> — labelled bundled sample. TikTok has no keyless trend API: Creative Center now refuses requests without a signed login. Set OWJ_TIKTOK_LIVE=1 to try it anyway.</li>
       <li><strong>Instagram</strong> — no public trend API without login. Owj ships a labelled sample set so the idea engine stays usable. Do not treat those rows as live Explore rankings.</li>
     </ul>
 
